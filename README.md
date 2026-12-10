@@ -20,7 +20,7 @@
 | Проект | Что это | Стек | Статус |
 |---|---|---|---|
 | [**Fitz**](https://github.com/aether-st/Fitz-1.1.5.0) | Настольный ИИ-ассистент «Фитц» с анимированным Live2D-персонажем: команды системы, память, зрение, голос | Python 3.12, PyQt6, Live2D | Основной проект. MIT |
-| [**ILB**](https://github.com/aether-st/ILB) | Учёт продаж, товаров и кассы для малого бизнеса — локальная альтернатива 1С | Python, Flask, SQLAlchemy, SQLite | Коммерческая версия |
+| [**ASB**](https://github.com/aether-st/ASB) | Учёт продаж, товаров и кассы для малого бизнеса — локальная альтернатива 1С | Python, Flask, SQLAlchemy, SQLite | Коммерческая версия |
 | [**Aether Sentinel Web**](https://github.com/aether-st/aether-sentinel-web) | Веб-сканер локальной сети: устройства, порты, уязвимости, отчёты | Python, FastAPI, WebSocket, JS | Бета. MIT |
 | [**BIOS Backup**](https://github.com/sima-lang/bios_backup) | Утилита для инвентаризации BIOS перед обновлением | Python, WMI | Учебный проект. MIT |
 | [**Anti-Theft**](https://github.com/sima-lang/anti_theft_) | Учебный пример работы с `psutil`, Windows Firewall и `cryptography` | Python | Учебный, не средство защиты. MIT |
