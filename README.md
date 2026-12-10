@@ -1,27 +1,25 @@
-# ✦ AETHER STUDIO
+# ✦ Тимур (Ishira)
 
-**«Нечто большее, чем код»**
+**Основатель Aether Studio · Python-разработчик · Инди-разработчик**
 
-Меня зовут **Тимур** (на GitHub — [`sima-lang`](https://github.com/sima-lang), в играх — Ishira).
-Я независимый разработчик: пишу настольные ИИ-ассистенты, локальные инструменты для малого бизнеса,
-сетевые утилиты и игры. Всё — один разработчик, без команд и без облачной зависимости там, где можно обойтись локально.
+Меня зовут **Тимур**. Я разрабатываю настольные ИИ-ассистенты, локальные инструменты для бизнеса, сетевые утилиты и игры. 
 
+Раньше я делал всё один. Теперь я основал **Aether Studio** — независимую инди-студию, где мы с командой создаем технологии с душой. Мы верим, что ИИ — это не замена человеку, а мощный ускоритель, который позволяет даже маленькой команде делать большие вещи.
+
+- 🏢 Студия: **[Aether Studio](https://github.com/aether-st)**
 - 🌐 Портфолио: **[sima-lang.github.io](https://sima-lang.github.io/)**
 - 🎮 Игры: **[ishiraa.itch.io](https://ishiraa.itch.io)**
 - ✉️ Связь: **simayory74@gmail.com**
 
 ---
 
-## 🚀 Проекты
+## 🚀 Проекты студии
 
 | Проект | Что это | Стек | Статус |
 |---|---|---|---|
-| [**Fitz**](https://github.com/sima-lang/Fitz-1.1.5.0) | Настольный ИИ-ассистент «Фитц» с анимированным Live2D-персонажем: команды системы, память, зрение, голос, автономный режим | Python 3.12, PyQt6, Live2D | Основной проект. MIT, тесты 194 passed |
-| [**ILB**](https://github.com/sima-lang/ILB) | Учёт продаж, товаров и кассы для малого бизнеса — локальная альтернатива 1С: роли, штрихкоды, финансы, бэкапы | Python, Flask, SQLAlchemy, SQLite | Рабочая версия, коммерческая лицензия |
-| [**Aether Sentinel Web**](https://github.com/sima-lang/aether-sentinel-web) | Веб-сканер локальной сети: устройства, порты, уязвимости, отчёты, уведомления, расписание | Python, FastAPI, WebSocket, vanilla JS | Бета. MIT |
-| [**BIOS Backup**](https://github.com/sima-lang/bios_backup) | Утилита для инвентаризации BIOS перед обновлением (сбор версии, предупреждения по питанию) | Python, WMI | Учебный проект. MIT |
-| [**Anti-Theft**](https://github.com/sima-lang/anti_theft_) | Учебный пример работы с `psutil`, Windows Firewall и `cryptography.Fernet` | Python | Учебный, не средство защиты. MIT |
-| [**Портфолио**](https://github.com/sima-lang/sima-lang.github.io) | Личный сайт: «Forge of Dark Things» | HTML/CSS/JS, без сборки | Живой сайт |
+| [**Fitz**](https://github.com/aether-st/Fitz-1.1.5.0) | Настольный ИИ-ассистент с анимированным Live2D-персонажем: команды системы, память, зрение, голос | Python 3.12, PyQt6, Live2D | Основной проект |
+| [**ILB**](https://github.com/aether-st/ILB) | Учёт продаж и кассы для малого бизнеса — локальная альтернатива 1С | Python, Flask, SQLAlchemy, SQLite | Коммерческая версия |
+| [**Aether Sentinel Web**](https://github.com/aether-st/aether-sentinel-web) | Веб-сканер локальной сети: устройства, порты, уязвимости, отчёты | Python, FastAPI, WebSocket, JS | Бета |
 
 ## 🛠️ Чем работаю
 
@@ -34,18 +32,14 @@
 ![Godot](https://img.shields.io/badge/Godot-478CBF?logo=godotengine&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-**Направления:** настольные приложения · локальные ИИ-ассистенты (LLM API, память, голос, зрение) ·
-бизнес-инструменты с локальным хранением данных · сетевые утилиты · инди-игры на Godot.
+**Направления:** настольные приложения · локальные ИИ-ассистенты · бизнес-инструменты · сетевые утилиты · инди-игры.
 
-## 🧭 Принципы
+## 🧭 Принципы студии
 
-- **Данные — у пользователя.** Программы работают локально: никакой обязательной облачной синхронизации.
-- **Честный README.** В описаниях указано, что проверено, а что нет; учебные проекты помечены как учебные.
-- **Секреты — только в `.env`.** Ключи и токены не попадают в репозитории.
+- **Данные — у пользователя.** Никакой обязательной облачной синхронизации.
+- **Честный код.** Мы пишем открытые проекты (MIT) и коммерческие продукты.
+- **Ускорение ИИ.** Мы используем нейросети для генерации кода, но архитектура и ответственность — всегда на нас.
 
-## 📊 Немного статистики
+---
 
-![GitHub](https://img.shields.io/github/followers/sima-lang?label=Followers&style=flat)
-![Last commit](https://img.shields.io/github/last-commit/sima-lang/Fitz-1.1.5.0?label=Последний%20коммит)
-
-<sub>Профиль на GitHub: [@sima-lang](https://github.com/sima-lang) · Портфолио: [sima-lang.github.io](https://sima-lang.github.io/)</sub>
+<sub>Профиль на GitHub: [@sima-lang](https://github.com/sima-lang) · Студия: [@aether-st](https://github.com/aether-st)</sub>
