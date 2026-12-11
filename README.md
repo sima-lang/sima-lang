@@ -70,7 +70,7 @@ SQLite в режиме WAL, пройден аудит безопасности (
 
 | Игра | Что это | Стек | Статус |
 |---|---|---|---|
-| [**PURGATORY**](https://ishiraa.itch.io/purgatory) | Мрачный pixel-art рогалик в духе Dark Souls и Brotato: рыцарь в Чистилище, безжалостные противники, прокачка, смерть как часть прогресса | Godot 4, GDScript, Pixel Art | [**Играть на itch.io**](https://ishiraa.itch.io/purgatory) |
+| [**PURGATORY**](https://ishiraa.itch.io/purgatory) | Мрачный pixel-art рогалик в духе Dark Souls и Brotato: рыцарь в Чистилище, безжалостные противники, прокачка, смерть как часть прогресса | Godot 4, GDScript, Pixel Art | В разработке — ранняя сборка: [**попробовать**](https://ishiraa.itch.io/purgatory) |
 
 ## 🕶️ Ghost Browser — браузер, в котором вас почти не видно
 
