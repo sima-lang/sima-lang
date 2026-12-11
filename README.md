@@ -36,7 +36,7 @@ SQLite в режиме WAL, пройден аудит безопасности (
 
 ---
 
-## 🚀 Остальные проекты
+## 🚀 Продукты
 
 | Проект | Что это | Стек | Статус |
 |---|---|---|---|
@@ -44,16 +44,20 @@ SQLite в режиме WAL, пройден аудит безопасности (
 | [**Aether Sentinel Web**](https://github.com/aether-st/aether-sentinel-web) | Веб-сканер локальной сети: устройства, порты, уязвимости, отчёты, уведомления в Telegram | Python, FastAPI, WebSocket, JS | Бета. MIT |
 | [**Портфолио**](https://github.com/sima-lang/sima-lang.github.io) | Личный сайт-портфолио | HTML/CSS/JS, без сборки | Живой сайт |
 
-<details>
-<summary><b>🎓 Учебные и архивные проекты</b></summary>
+## 🎮 Игры
+
+| Игра | Что это | Стек | Статус |
+|---|---|---|---|
+| [**PURGATORY**](https://ishiraa.itch.io/purgatory) | Мрачный pixel-art рогалик в духе Dark Souls и Brotato: рыцарь в Чистилище, безжалостные противники, прокачка, смерть как часть прогресса | Godot 4, GDScript, Pixel Art | [**Играть на itch.io**](https://ishiraa.itch.io/purgatory) |
+| **Ghost Browser** | Анонимный браузер со встроенным Tor: история, кэш и куки уничтожаются автоматически, приватность в один клик | Python, PySide6, Tor | В разработке, репозиторий открою к релизу |
+
+## 🎓 Учебные и архивные проекты
 
 | Проект | Что это | Стек |
 |---|---|---|
 | [**BIOS Backup**](https://github.com/sima-lang/bios_backup) | Инвентаризация BIOS перед обновлением: версия, производитель, проверка питания | Python, WMI |
 | [**Anti-Theft**](https://github.com/sima-lang/anti_theft_) | Учебный пример работы с `psutil`, Windows Firewall и `cryptography`. Не является средством защиты | Python |
 | [**ILBkeys**](https://github.com/sima-lang/ILBkeys) | Список демо-ключей для запуска ASB без покупки лицензии — для портфолио и тестов | — |
-
-</details>
 
 ## 🛠️ Чем работаю
 
