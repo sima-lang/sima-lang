@@ -9,7 +9,7 @@
 > **Важное уточнение:** все проекты, представленные ниже (ASB, Fitz, Sentinel), были спроектированы и написаны мной *в одиночку*, до формирования текущей команды студии. Это моя личная база и опыт, на котором теперь строится Aether Studio.
 
 - 💬 **Telegram: [@Ish1ra](https://t.me/Ish1ra)** — отвечаю быстрее всего
-- 🏢 Студия: **[Aether Studio](https://github.com/aether-st)**
+- 🏢 Студия: **[Aether Studio](https://github.com/aether-st)** · **[aether-st.github.io](https://aether-st.github.io/)**
 - 🌐 Портфолио: **[sima-lang.github.io](https://sima-lang.github.io/)**
 - 🎮 Игры: **[ishiraa.itch.io](https://ishiraa.itch.io)**
 - ✉️ Почта: **simayory74@gmail.com**
